@@ -1,6 +1,5 @@
 
 USE CustomerOrderDB;
-GO
 
 INSERT INTO Customers VALUES
 (1, 'Arjun', 'Salem'),
@@ -13,9 +12,7 @@ INSERT INTO Orders VALUES
 (102, 1, '2026-11-15', 1200.00),
 (103, 2, '2026-11-18', 4500.00),
 (104, 4, '2026-12-01', 800.00);
-GO
 
 
 SELECT * FROM Customers;
-
 SELECT * FROM Orders;
