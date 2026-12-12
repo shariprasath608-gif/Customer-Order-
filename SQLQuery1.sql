@@ -1,9 +1,9 @@
 
 CREATE DATABASE CustomerOrderDB;
-GO
+
 
 USE CustomerOrderDB;
-GO
+
 
 CREATE TABLE Customers
 (
@@ -21,4 +21,4 @@ CREATE TABLE Orders
     FOREIGN KEY (CustomerID)
     REFERENCES Customers(CustomerID)
 );
-GO
+
